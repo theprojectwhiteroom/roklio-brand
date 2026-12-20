@@ -1,0 +1,35 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="marks/lockup-dark.svg">
+  <img src="marks/lockup-light.svg" width="215" alt="Roklio">
+</picture>
+
+## Visual identity
+
+[Roklio](https://roklio.com/en/) is a chess platform for play, practice and game review. The rook identifies the product. Lio, the green-maned knight, guides players through lessons. Roklio is part of [The Project White Room](https://theprojectwhiteroom.org/), an [Eighred Company](https://eighred.com/) initiative.
+
+[Identity guide](docs/identity.md) · [Türkçe rehber](docs/kimlik.md) · [Rights and permissions](LICENSE.md)
+
+<img src="social/dark.png" width="48%" alt="Roklio on a dark board"> <img src="social/light.png" width="48%" alt="Roklio on a light board">
+
+### Artwork
+
+Choose the column that matches the background. All lettering in these SVGs is outlined.
+
+| Artwork | Dark background | Light background | Monochrome |
+|---|---|---|---|
+| Rook and name | [Lime](marks/lockup-dark.svg) | [Green](marks/lockup-light.svg) | [White](marks/lockup-white.svg) · [Black](marks/lockup-black.svg) |
+| Rook | [Lime](marks/rook-dark.svg) | [Green](marks/rook-light.svg) | [White](marks/rook-white.svg) · [Black](marks/rook-black.svg) |
+| Wordmark | [Lime](marks/wordmark-dark.svg) | [Green](marks/wordmark-light.svg) | [White](marks/wordmark-white.svg) · [Black](marks/wordmark-black.svg) |
+| Profile · 1024 × 1024 | [Dark PNG](profiles/dark.png) | [Light PNG](profiles/light.png) | |
+| Social preview · 1280 × 640 | [Dark PNG](social/dark.png) | [Light PNG](social/light.png) | |
+
+| Other assets | Files |
+|---|---|
+| Browser tabs | [SVG](icons/favicon.svg) · [ICO](icons/favicon.ico) · [16](icons/icon-16.png) · [32](icons/icon-32.png) · [48](icons/icon-48.png) |
+| Home screens | [180](icons/icon-180.png) · [192](icons/icon-192.png) · [512](icons/icon-512.png) |
+| Character | [Lio](character/lio.webp) |
+| Colour palette | [CSS](tokens/colors.css) · [JSON](tokens/colors.json) |
+
+### Permissions
+
+This is a public reference collection. The [Eighred Private Source License 2026.12.1](LICENSE.md) applies to Eighred’s material. It grants no permission for commercial use, redistribution or endorsement. Other rights holders retain their rights. For corrections, see [Feedback](CONTRIBUTING.md).

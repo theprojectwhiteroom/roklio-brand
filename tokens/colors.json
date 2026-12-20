@@ -1,0 +1,18 @@
+{
+  "dark": {
+    "background": "#101312",
+    "accent": "#99EB39",
+    "ink": "#F1F5F2",
+    "secondary": "#B9C4BF",
+    "surface": "#1A1E1D",
+    "line": "#39433E"
+  },
+  "light": {
+    "background": "#F1F5EF",
+    "accent": "#306709",
+    "ink": "#191E1A",
+    "secondary": "#4E6054",
+    "surface": "#FFFFFF",
+    "line": "#CFDBD0"
+  }
+}

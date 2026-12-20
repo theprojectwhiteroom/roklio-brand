@@ -1,0 +1,17 @@
+[data-roklio-theme="dark"] {
+  --roklio-background: #101312;
+  --roklio-accent: #99EB39;
+  --roklio-ink: #F1F5F2;
+  --roklio-secondary: #B9C4BF;
+  --roklio-surface: #1A1E1D;
+  --roklio-line: #39433E;
+}
+
+[data-roklio-theme="light"] {
+  --roklio-background: #F1F5EF;
+  --roklio-accent: #306709;
+  --roklio-ink: #191E1A;
+  --roklio-secondary: #4E6054;
+  --roklio-surface: #FFFFFF;
+  --roklio-line: #CFDBD0;
+}

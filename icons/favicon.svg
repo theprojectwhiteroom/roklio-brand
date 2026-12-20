@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Roklio">
+<title>Roklio</title>
+<rect x="0" y="0" width="64" height="64" fill="#101312"/><path transform="translate(5 3) scale(1.125)" fill="#99EB39" d="M4 5q0-2 2-2h6q2 0 2 2v6h5V4q0-2 2-2h6q2 0 2 2v7h5V5q0-2 2-2h6q2 0 2 2v12l-6 6 2 14H29v-9a5 5 0 0 0-10 0v9H8l2-14-6-6ZM7 40h34q5 1 5 6 0 3-3 3H5q-3 0-3-3 0-5 5-6Z"/>
+</svg>
