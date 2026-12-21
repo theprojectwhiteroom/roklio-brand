@@ -33,8 +33,10 @@ The original Lio has a green mane and scarf. Royal Lio wears a gold crown. Ice L
 
 The two swords identify a live game. The same pair appears when a match is found and in the daily game task. On the bright green play button, the silhouette is black.
 
-![Crossed swords, book, castle, bot, puzzle and target](gameplay.png)
+The [30 game symbols](gameplay.png) cover play and quests, match review, competition and time controls, chess pieces and the adventure path.
 
-On the map, a chess piece marks a lesson and the castle marks the end of a stage. The same chest appears on the path, in daily tasks and in the reward dialog. The map castle is distinct from the rook used as the product mark.
+In the [Puzzle Academy](academy.png), the daily puzzle and mixed practice share a background and text colour. The sun marks the daily puzzle. The target marks mixed practice.
+
+In [Pawn Valley](adventure.png), a chess piece marks a lesson and the castle marks the end of a stage. The same chest appears on the path, in daily tasks and in the reward dialog. The map castle is distinct from the rook used as the product mark.
 
 <img src="../character/adventure.webp" width="288" alt="Six chess pieces, the reward chest, the stage castle and an open book">

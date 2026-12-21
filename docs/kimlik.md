@@ -33,8 +33,10 @@ Lio’nun ilk tasarımında yelesi ve fuları yeşildir. Kraliyet’te altın ta
 
 Çapraz kılıçlar canlı maçı gösterir. Rakip bulunduğunda ve günlük maç görevinde de aynı simge yer alır. Parlak yeşil oyun düğmesinde kılıçlar siyahtır.
 
-![Çapraz kılıçlar, kitap, hisar, robot, bulmaca ve hedef](gameplay.png)
+[30 oyun simgesini](gameplay.png) görevler, maç analizi, rekabet ve süre, satranç taşları ve macera yolu başlıkları altında inceleyebilirsin.
 
-Haritada satranç taşı bir dersi, hisar ise etabın sonunu gösterir. Haritada, günlük görevlerde ve ödül penceresinde aynı sandık yer alır. Roklio’nun logosunda ise tek bir kale taşı kullanılır.
+[Günün bulmacası ve karışık antrenman](academy.png) aynı zemin ve yazı rengini kullanır. Günlük bulmacayı güneş, karışık antrenmanı hedef simgesiyle ayırt edebilirsin.
+
+[Piyon Vadisi’nde](adventure.png) satranç taşı bir dersi, hisar ise etabın sonunu gösterir. Haritada, günlük görevlerde ve ödül penceresinde aynı sandık yer alır. Roklio’nun logosunda ise tek bir kale taşı kullanılır.
 
 <img src="../character/adventure.webp" width="288" alt="Altı satranç taşı, ödül sandığı, etap sonundaki hisar ve açık kitap">

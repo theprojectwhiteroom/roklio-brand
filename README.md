@@ -17,6 +17,12 @@
 
 <img src="character/lio.webp" height="108" alt="Lio with a green mane"> &nbsp; <img src="character/lio-royal.webp" height="108" alt="Royal Lio with a gold crown"> &nbsp; <img src="character/lio-ice.webp" height="108" alt="Ice Lio with a blue mane">
 
+### Inside Roklio
+
+The [adventure path](docs/adventure.png) uses chess pieces to mark lessons. In the [Puzzle Academy](docs/academy.png), the sun marks the daily puzzle and the target marks mixed practice. The [30 game symbols](docs/gameplay.png) are grouped by where players see them.
+
+<img src="docs/adventure.png" width="32%" alt="Pawn Valley with a chest between the pawn and rook lessons"> <img src="docs/academy.png" width="32%" alt="Puzzle Academy with daily and mixed practice on matching dark cards">
+
 ### Artwork
 
 Choose the column that matches the background. All lettering in these SVGs is outlined.
@@ -34,7 +40,7 @@ Choose the column that matches the background. All lettering in these SVGs is ou
 | Browser tabs | [SVG](icons/favicon.svg) · [ICO](icons/favicon.ico) · [16](icons/icon-16.png) · [32](icons/icon-32.png) · [48](icons/icon-48.png) |
 | Home screens | [180](icons/icon-180.png) · [192](icons/icon-192.png) · [512](icons/icon-512.png) |
 | Lio | [Original](character/lio.webp) · [Royal](character/lio-royal.webp) · [Ice](character/lio-ice.webp) |
-| Adventure map | [Landmarks](character/adventure.webp) · [Game symbols](docs/gameplay.png) |
+| Adventure map | [Landmarks](character/adventure.webp) |
 | Colour palette | [CSS](tokens/colors.css) · [JSON](tokens/colors.json) |
 
 ### Permissions
