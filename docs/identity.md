@@ -2,6 +2,8 @@
 
 [Collection](../README.md) · [Türkçe](kimlik.md)
 
+> **For reference only.** Any other use requires prior written permission from Eighred Company, subject to the exceptions in the [EPSL](../LICENSE.md).
+
 Use **Roklio** in prose. The lower-case lettering belongs to the mark. The complete signature pairs that lettering with a rook. In a profile crop, a browser tab or a small square, use the rook alone and preserve the doorway as negative space.
 
 ## Size and space
@@ -23,8 +25,16 @@ The wordmark is based on [Nunito Variable](https://github.com/googlefonts/nunito
 
 ## Lio
 
-<img src="../character/lio.webp" width="112" alt="Lio, a white knight with a green mane">
-
 Lio accompanies lessons and practice prompts. Keep the ears, mane and expression visible. Use the rook for account identity, legal notices and application icons.
 
-The [EPSL](../LICENSE.md) governs Eighred’s material. This guide describes the identity without granting use rights.
+The original Lio has a green mane and scarf. Royal Lio wears a gold crown. Ice Lio has a blue mane and a snowflake clasp. These three designs identify the same character.
+
+## Play and progress
+
+The two swords identify a live game. The same pair appears when a match is found and in the daily game task. On the bright green play button, the silhouette is black.
+
+![Crossed swords, book, castle, bot, puzzle and target](gameplay.png)
+
+On the map, a chess piece marks a lesson and the castle marks the end of a stage. The same chest appears on the path, in daily tasks and in the reward dialog. The map castle is distinct from the rook used as the product mark.
+
+<img src="../character/adventure.webp" width="288" alt="Six chess pieces, the reward chest, the stage castle and an open book">

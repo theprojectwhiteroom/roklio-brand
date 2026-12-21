@@ -2,6 +2,8 @@
 
 [Koleksiyon](../README.md) · [English](identity.md)
 
+> **Yalnızca inceleme amaçlıdır.** [EPSL](../LICENSE.md) kapsamındaki istisnalar dışında her türlü kullanım için Eighred Company’den önceden yazılı izin alınmalıdır.
+
 Metin içinde **Roklio** yazılır. Logodaki küçük harfli yazı, kale simgesiyle birlikte kullanılır. Profil resmi, tarayıcı sekmesi ve dar kare alanlarda tek başına kale yeterlidir. Kalenin kapısından arka plan görünmelidir.
 
 ## Boyut ve boşluk
@@ -23,8 +25,16 @@ Logodaki yazı, [Nunito Variable](https://github.com/googlefonts/nunito) ailesin
 
 ## Lio
 
-<img src="../character/lio.webp" width="112" alt="Yeşil yeleli beyaz at Lio">
-
 Lio, derslerde ve alıştırmalarda oyuncuya eşlik eder. Kulakları, yelesi ve yüz ifadesi görünür kalmalıdır. Hesap simgelerinde, uygulama ikonlarında ve hukuki bildirimlerde kale kullanılır.
 
-Eighred’e ait çalışmalar [EPSL](../LICENSE.md) kapsamındadır. Bu rehber ticari kullanım veya yeniden dağıtım izni vermez.
+Lio’nun ilk tasarımında yelesi ve fuları yeşildir. Kraliyet’te altın taç, Buz’da mavi yele ve kar tanesi biçiminde bir toka bulunur. Üçü de aynı karakteri temsil eder.
+
+## Oyun ve ilerleme
+
+Çapraz kılıçlar canlı maçı gösterir. Rakip bulunduğunda ve günlük maç görevinde de aynı simge yer alır. Parlak yeşil oyun düğmesinde kılıçlar siyahtır.
+
+![Çapraz kılıçlar, kitap, hisar, robot, bulmaca ve hedef](gameplay.png)
+
+Haritada satranç taşı bir dersi, hisar ise etabın sonunu gösterir. Haritada, günlük görevlerde ve ödül penceresinde aynı sandık yer alır. Roklio’nun logosunda ise tek bir kale taşı kullanılır.
+
+<img src="../character/adventure.webp" width="288" alt="Altı satranç taşı, ödül sandığı, etap sonundaki hisar ve açık kitap">

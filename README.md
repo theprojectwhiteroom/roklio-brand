@@ -5,11 +5,17 @@
 
 ## Visual identity
 
+> **For reference only.** Any other use requires prior written permission from Eighred Company, subject to the exceptions in the [EPSL](LICENSE.md).
+
 [Roklio](https://roklio.com/en/) is a chess platform for play, practice and game review. The rook identifies the product. Lio, the green-maned knight, guides players through lessons. Roklio is part of [The Project White Room](https://theprojectwhiteroom.org/), an [Eighred Company](https://eighred.com/) initiative.
 
 [Identity guide](docs/identity.md) · [Türkçe rehber](docs/kimlik.md) · [Rights and permissions](LICENSE.md)
 
 <img src="social/dark.png" width="48%" alt="Roklio on a dark board"> <img src="social/light.png" width="48%" alt="Roklio on a light board">
+
+### Lio
+
+<img src="character/lio.webp" height="108" alt="Lio with a green mane"> &nbsp; <img src="character/lio-royal.webp" height="108" alt="Royal Lio with a gold crown"> &nbsp; <img src="character/lio-ice.webp" height="108" alt="Ice Lio with a blue mane">
 
 ### Artwork
 
@@ -27,9 +33,10 @@ Choose the column that matches the background. All lettering in these SVGs is ou
 |---|---|
 | Browser tabs | [SVG](icons/favicon.svg) · [ICO](icons/favicon.ico) · [16](icons/icon-16.png) · [32](icons/icon-32.png) · [48](icons/icon-48.png) |
 | Home screens | [180](icons/icon-180.png) · [192](icons/icon-192.png) · [512](icons/icon-512.png) |
-| Character | [Lio](character/lio.webp) |
+| Lio | [Original](character/lio.webp) · [Royal](character/lio-royal.webp) · [Ice](character/lio-ice.webp) |
+| Adventure map | [Landmarks](character/adventure.webp) · [Game symbols](docs/gameplay.png) |
 | Colour palette | [CSS](tokens/colors.css) · [JSON](tokens/colors.json) |
 
 ### Permissions
 
-This is a public reference collection. The [Eighred Private Source License 2026.12.1](LICENSE.md) applies to Eighred’s material. It grants no permission for commercial use, redistribution or endorsement. Other rights holders retain their rights. For corrections, see [Feedback](CONTRIBUTING.md).
+The [Eighred Private Source License 2026.12.1](LICENSE.md) applies to Eighred’s work. Third-party materials remain subject to their own terms. [Report an issue](CONTRIBUTING.md).
