@@ -1,6 +1,6 @@
 # Roklio identity
 
-[Collection](../README.md) · [Türkçe](kimlik.md)
+[Collection](../README.md)
 
 > **For reference only.** Any other use requires prior written permission from Eighred Company, subject to the exceptions in the [EPSL](../LICENSE.md).
 

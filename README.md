@@ -9,7 +9,7 @@
 
 [Roklio](https://roklio.com/en/) is a chess platform for play, practice and game review. The rook identifies the product. Lio, the green-maned knight, guides players through lessons. Roklio is part of [The Project White Room](https://theprojectwhiteroom.org/), an [Eighred Company](https://eighred.com/) initiative.
 
-[Identity guide](docs/identity.md) · [Türkçe rehber](docs/kimlik.md) · [Rights and permissions](LICENSE.md)
+[Identity guide](docs/identity.md) · [Rights and permissions](LICENSE.md)
 
 <img src="social/dark.png" width="48%" alt="Roklio on a dark board"> <img src="social/light.png" width="48%" alt="Roklio on a light board">
 
@@ -19,9 +19,9 @@
 
 ### Inside Roklio
 
-The [adventure path](docs/adventure.png) uses chess pieces to mark lessons. In the [Puzzle Academy](docs/academy.png), the sun marks the daily puzzle and the target marks mixed practice. The [30 game symbols](docs/gameplay.png) are grouped by where players see them.
+In [Pawn Valley](docs/adventure.png), each chess piece marks a lesson. In the [Puzzle Academy](docs/academy.png), the sun marks the daily puzzle and the target marks mixed practice. The [icon sheet](docs/gameplay.png) groups 30 symbols by their role in the game.
 
-<img src="docs/adventure.png" width="32%" alt="Pawn Valley with a chest between the pawn and rook lessons"> <img src="docs/academy.png" width="32%" alt="Puzzle Academy with daily and mixed practice on matching dark cards">
+<a href="docs/adventure.png"><img src="docs/adventure.png" width="32%" alt="Pawn Valley with a chest between the pawn and rook lessons"></a> <a href="docs/academy.png"><img src="docs/academy.png" width="32%" alt="Puzzle Academy with daily and mixed practice on matching dark cards"></a>
 
 ### Artwork
 
